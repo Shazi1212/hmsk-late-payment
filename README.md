@@ -4,6 +4,8 @@ A client has not paid and you want to know what you can claim: this works out th
 
 **Use it free:** https://hmsk.life/tools/late-payment/
 
+[![Late Payment Interest + Letter: screenshot](https://hmsk.life/assets/images/tools/late-payment.png)](https://hmsk.life/tools/late-payment/)
+
 ## What it does
 
 - Input: unpaid amount, due date, business or consumer client, UK or German law.
